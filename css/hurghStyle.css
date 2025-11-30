@@ -1,0 +1,1051 @@
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f8f5f2;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Container Class */
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Navigation */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background-color: #fff;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #c56f2c;
+    }
+
+    nav .logo img {
+      width: 35px;
+      height: 35px;
+    }
+
+    nav .links {
+      display: flex;
+      gap: 25px;
+    }
+
+    nav .links a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav .links a:hover {
+      color: #c56f2c;
+    }
+
+    nav .buttons {
+      display: flex;
+      gap: 15px;
+      align-items: center;
+    }
+
+    nav .buttons a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    nav .buttons .signup {
+      background: linear-gradient(135deg, #c56f2c, #e39d5c);
+      color: white;
+      padding: 8px 18px;
+      border-radius: 25px;
+      font-weight: bold;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    nav .buttons .signup:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 8px rgba(197, 111, 44, 0.3);
+    }
+
+    /* Destination Hero */
+    .destination-hero {
+      height: 70vh;
+      background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                  url('https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2000&q=80');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      margin-bottom: 50px;
+    }
+
+    .hero-content h1 {
+      font-size: 4rem;
+      margin-bottom: 20px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    }
+
+    .hero-content p {
+      font-size: 1.5rem;
+      margin-bottom: 30px;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+    }
+
+    .hero-stats {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      margin-top: 30px;
+    }
+
+    .stat {
+      text-align: center;
+    }
+
+    .stat-number {
+      font-size: 2rem;
+      font-weight: bold;
+      display: block;
+    }
+
+    .stat-label {
+      font-size: 0.9rem;
+      opacity: 0.9;
+    }
+
+    /* Section Title */
+    .section-title {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .section-title h2 {
+      font-size: 2.5rem;
+      color: #9c5723;
+      margin-bottom: 15px;
+    }
+
+    .section-title p {
+      font-size: 1.1rem;
+      color: #666;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    /* Destination Details */
+    .destination-details {
+      padding: 80px 0;
+    }
+
+    .details-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 40px;
+      margin-bottom: 60px;
+    }
+
+    .main-content h2 {
+      font-size: 2.5rem;
+      color: #c56f2c;
+      margin-bottom: 20px;
+    }
+
+    .main-content p {
+      font-size: 1.1rem;
+      margin-bottom: 25px;
+      color: #555;
+    }
+
+    .highlight-box {
+      background: linear-gradient(135deg, #fce4d6, #fbefea);
+      padding: 25px;
+      border-radius: 15px;
+      margin: 30px 0;
+      border-left: 5px solid #c56f2c;
+    }
+
+    .highlight-box h3 {
+      color: #c56f2c;
+      margin-bottom: 15px;
+    }
+
+    /* Experiences Section */
+    .experiences {
+      margin: 50px 0;
+    }
+
+    .experiences h3 {
+      font-size: 2rem;
+      color: #2c3e50;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    .experience-cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+    }
+
+    .experience-card {
+      flex: 1;
+      min-width: 300px;
+      max-width: 380px;
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: box-shadow 0.3s;
+    }
+
+    .experience-card:hover {
+      box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    }
+
+    .exp-img {
+      height: 200px;
+      overflow: hidden;
+    }
+
+    .exp-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s;
+    }
+
+    .experience-card:hover .exp-img img {
+      transform: scale(1.1);
+    }
+
+    .exp-content {
+      padding: 20px;
+    }
+
+    .exp-content h4 {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+      color: #2c3e50;
+    }
+
+    .exp-content p {
+      font-size: 0.95rem;
+      color: #666;
+      margin-bottom: 15px;
+    }
+
+    .exp-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 15px;
+    }
+
+    .price {
+      font-size: 1.2rem;
+      font-weight: bold;
+      color: #c56f2c;
+    }
+
+    .rating {
+      color: #ffc107;
+    }
+
+    .book-btn {
+      background: linear-gradient(135deg, #c56f2c, #e39d5c);
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 25px;
+      font-weight: bold;
+      cursor: pointer;
+      width: 100%;
+      transition: transform 0.3s;
+    }
+
+    .book-btn:hover {
+      transform: translateY(-2px);
+    }
+
+    /* Sidebar */
+    .sidebar {
+      position: sticky;
+      top: 100px;
+      height: fit-content;
+    }
+
+    .quick-info, .booking-widget {
+      background: white;
+      border-radius: 15px;
+      padding: 25px;
+      margin-bottom: 25px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .quick-info h4, .booking-widget h4 {
+      font-size: 1.3rem;
+      color: #2c3e50;
+      margin-bottom: 20px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #f0f0f0;
+    }
+
+    .quick-info ul {
+      list-style: none;
+    }
+
+    .quick-info li {
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .booking-widget form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .form-group label {
+      margin-bottom: 5px;
+      font-weight: 500;
+    }
+
+    .form-group input, .form-group select {
+      padding: 12px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+
+    .widget-btn {
+      background: linear-gradient(135deg, #c56f2c, #e39d5c);
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: transform 0.3s;
+    }
+
+    .widget-btn:hover {
+      transform: translateY(-2px);
+    }
+
+    /* Best Destinations Section */
+    .hurghada-best-destinations {
+      padding: 80px 0;
+      background: linear-gradient(135deg, #f8f5f2 0%, #ffffff 100%);
+    }
+
+    .hurghada-destinations-slider {
+      display: flex;
+      gap: 25px;
+      overflow-x: auto;
+      padding: 20px 0;
+      scroll-behavior: smooth;
+    }
+
+    .hurghada-destinations-slider::-webkit-scrollbar {
+      height: 8px;
+    }
+
+    .hurghada-destinations-slider::-webkit-scrollbar-track {
+      background: #f1f1f1;
+      border-radius: 10px;
+    }
+
+    .hurghada-destinations-slider::-webkit-scrollbar-thumb {
+      background: #c56f2c;
+      border-radius: 10px;
+    }
+
+    .hurghada-destination-slide {
+      min-width: 300px;
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .hurghada-destination-slide:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    }
+
+    .hurghada-slide-image {
+      height: 200px;
+      overflow: hidden;
+    }
+
+    .hurghada-slide-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s;
+    }
+
+    .hurghada-destination-slide:hover .hurghada-slide-image img {
+      transform: scale(1.1);
+    }
+
+    .hurghada-slide-content {
+      padding: 20px;
+    }
+
+    .hurghada-slide-content h4 {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+      color: #2c3e50;
+    }
+
+    .hurghada-slide-content p {
+      color: #666;
+      margin-bottom: 15px;
+      font-size: 0.9rem;
+    }
+
+    .hurghada-slide-features {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 15px;
+    }
+
+    .hurghada-feature {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.8rem;
+      color: #666;
+    }
+
+    .hurghada-local-highlight {
+      background: #fce4d6;
+      padding: 8px 12px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      color: #c56f2c;
+      font-weight: 500;
+    }
+
+    /* Food Destinations Section */
+    .hurghada-food-destinations {
+      padding: 80px 0;
+      background: white;
+    }
+
+    .hurghada-food-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .hurghada-food-card {
+      flex: 1;
+      min-width: 300px;
+      max-width: 380px;
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .hurghada-food-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    }
+
+    .hurghada-food-image {
+      height: 200px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .hurghada-food-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s;
+    }
+
+    .hurghada-food-card:hover .hurghada-food-image img {
+      transform: scale(1.1);
+    }
+
+    .hurghada-food-badge {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      background: #c56f2c;
+      color: white;
+      padding: 5px 10px;
+      border-radius: 15px;
+      font-size: 0.8rem;
+      font-weight: bold;
+    }
+
+    .hurghada-food-content {
+      padding: 20px;
+    }
+
+    .hurghada-food-content h4 {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+      color: #2c3e50;
+    }
+
+    .hurghada-food-rating {
+      color: #ffc107;
+      margin-bottom: 10px;
+    }
+
+    .hurghada-food-description {
+      color: #666;
+      margin-bottom: 15px;
+      font-size: 0.9rem;
+    }
+
+    .hurghada-food-features {
+      display: flex;
+      gap: 15px;
+      margin-bottom: 15px;
+    }
+
+    .hurghada-food-feature {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.8rem;
+      color: #666;
+    }
+
+    .hurghada-food-price {
+      font-size: 1.1rem;
+      font-weight: bold;
+      color: #c56f2c;
+      margin-bottom: 15px;
+    }
+
+    .hurghada-food-btn {
+      background: linear-gradient(135deg, #c56f2c, #e39d5c);
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 25px;
+      font-weight: bold;
+      cursor: pointer;
+      width: 100%;
+      transition: transform 0.3s;
+    }
+
+    .hurghada-food-btn:hover {
+      transform: translateY(-2px);
+    }
+
+    /* Hidden Gems Section */
+    .hurghada-hidden-gems {
+      padding: 80px 0;
+      background: #f8f5f2;
+    }
+
+    .hidden-gems-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .hidden-gem-card {
+      flex: 1;
+      min-width: 300px;
+      max-width: 380px;
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .hidden-gem-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    }
+
+    .hidden-gem-image {
+      height: 200px;
+      overflow: hidden;
+    }
+
+    .hidden-gem-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s;
+    }
+
+    .hidden-gem-card:hover .hidden-gem-image img {
+      transform: scale(1.1);
+    }
+
+    .hidden-gem-content {
+      padding: 20px;
+    }
+
+    .hidden-gem-content h4 {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+      color: #2c3e50;
+    }
+
+    .hidden-gem-content p {
+      color: #666;
+      margin-bottom: 15px;
+      font-size: 0.9rem;
+    }
+
+    .gem-type {
+      background: #e8f4f8;
+      color: #2c3e50;
+      padding: 5px 10px;
+      border-radius: 15px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+
+    /* Resource Sharing Banner */
+    .hurghada-resource-banner {
+      background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+      color: white;
+      padding: 80px 0;
+      text-align: center;
+      margin: 50px 0;
+    }
+
+    .hurghada-resource-banner h3 {
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+    }
+
+    .hurghada-resource-banner p {
+      font-size: 1.1rem;
+      margin-bottom: 30px;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .hurghada-resource-features {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .hurghada-resource-feature {
+      flex: 1;
+      min-width: 200px;
+      max-width: 250px;
+      text-align: center;
+    }
+
+    .hurghada-resource-feature i {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+      color: #c56f2c;
+    }
+
+    .hurghada-resource-feature h4 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+
+    .hurghada-resource-feature p {
+      font-size: 0.9rem;
+      color: #ccc;
+    }
+
+    /* Local Guides Section */
+    .local-guides {
+      background: white;
+      padding: 80px 0;
+      border-radius: 20px;
+      margin: 50px 0;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .local-guides h3 {
+      text-align: center;
+      font-size: 2.2rem;
+      color: #2c3e50;
+      margin-bottom: 40px;
+    }
+
+    .guides-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .guide-card {
+      flex: 1;
+      min-width: 250px;
+      max-width: 300px;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .guide-avatar {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin: 0 auto 15px;
+      border: 3px solid #c56f2c;
+    }
+
+    .guide-card h4 {
+      font-size: 1.2rem;
+      margin-bottom: 5px;
+      color: #2c3e50;
+    }
+
+    .guide-specialty {
+      color: #c56f2c;
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+
+    .guide-rating {
+      color: #ffc107;
+      margin-bottom: 15px;
+    }
+
+    .guide-btn {
+      background: transparent;
+      border: 2px solid #c56f2c;
+      color: #c56f2c;
+      padding: 8px 15px;
+      border-radius: 20px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+
+    .guide-btn:hover {
+      background: #c56f2c;
+      color: white;
+    }
+
+    /* Gallery Section */
+    .gallery {
+      margin: 60px 0;
+    }
+
+    .gallery h3 {
+      text-align: center;
+      font-size: 2.2rem;
+      color: #2c3e50;
+      margin-bottom: 40px;
+    }
+
+    .gallery-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .gallery-item {
+      flex: 1;
+      min-width: 250px;
+      max-width: 300px;
+      height: 250px;
+      border-radius: 10px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.1);
+    }
+
+    /* Footer */
+    footer {
+      background: #2c3e50;
+      color: white;
+      padding: 80px 0 30px;
+      margin-top: 80px;
+    }
+
+    .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 40px;
+      margin-bottom: 50px;
+    }
+
+    .footer-column {
+      flex: 1;
+      min-width: 250px;
+      max-width: 300px;
+    }
+
+    .footer-column h3 {
+      font-size: 1.3rem;
+      margin-bottom: 25px;
+      position: relative;
+      padding-bottom: 12px;
+    }
+
+    .footer-column h3::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 40px;
+      height: 3px;
+      background: #c56f2c;
+    }
+
+    .footer-column p {
+      margin-bottom: 25px;
+      color: #bdc3c7;
+      line-height: 1.6;
+      font-size: 0.95rem;
+    }
+
+    .footer-links {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .footer-links li {
+      margin-bottom: 12px;
+    }
+
+    .footer-links a {
+      color: #bdc3c7;
+      text-decoration: none;
+      transition: color 0.3s;
+      display: flex;
+      align-items: center;
+    }
+
+    .footer-links a:hover {
+      color: #c56f2c;
+    }
+
+    .footer-links a i {
+      margin-right: 8px;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .social-links a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.1);
+      color: white;
+      text-decoration: none;
+      transition: background 0.3s, transform 0.3s;
+    }
+
+    .social-links a:hover {
+      background: #c56f2c;
+      transform: translateY(-3px);
+    }
+
+    .copyright {
+      text-align: center;
+      padding-top: 30px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      color: #ccc;
+      font-size: 0.9rem;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 1024px) {
+      .details-grid {
+        grid-template-columns: 1fr;
+      }
+      
+      .sidebar {
+        position: static;
+      }
+      
+      .experience-cards,
+      .hurghada-food-grid,
+      .hidden-gems-grid,
+      .guides-grid,
+      .gallery-grid {
+        gap: 25px;
+      }
+      
+      .experience-card,
+      .hurghada-food-card,
+      .hidden-gem-card,
+      .guide-card,
+      .gallery-item {
+        min-width: 280px;
+        max-width: 350px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        padding: 15px 20px;
+        flex-wrap: wrap;
+      }
+      
+      nav .links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        margin-top: 15px;
+        gap: 15px;
+      }
+      
+      .hero-content h1 {
+        font-size: 2.5rem;
+      }
+      
+      .hero-content p {
+        font-size: 1.2rem;
+      }
+      
+      .hero-stats {
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+      
+      .destination-details,
+      .hurghada-best-destinations,
+      .hurghada-food-destinations,
+      .hurghada-hidden-gems,
+      .local-guides {
+        padding: 60px 0;
+      }
+      
+      .experience-cards,
+      .hurghada-food-grid,
+      .hidden-gems-grid,
+      .guides-grid,
+      .gallery-grid {
+        flex-direction: column;
+        align-items: center;
+      }
+      
+      .experience-card,
+      .hurghada-food-card,
+      .hidden-gem-card,
+      .guide-card,
+      .gallery-item {
+        min-width: 100%;
+        max-width: 400px;
+      }
+      
+      .section-title h2 {
+        font-size: 2rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      nav .buttons {
+        display: none;
+      }
+      
+      .hero-content h1 {
+        font-size: 2rem;
+      }
+      
+      .destination-details,
+      .hurghada-best-destinations,
+      .hurghada-food-destinations,
+      .hurghada-hidden-gems,
+      .local-guides {
+        padding: 40px 0;
+      }
+      
+      .section-title h2 {
+        font-size: 1.8rem;
+      }
+      
+      footer {
+        padding: 60px 0 25px;
+      }
+      
+      .footer-content {
+        flex-direction: column;
+        gap: 35px;
+      }
+      
+      .footer-column {
+        min-width: 100%;
+        max-width: 100%;
+        text-align: center;
+      }
+    }
+  
